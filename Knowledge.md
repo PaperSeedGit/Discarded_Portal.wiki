@@ -1,0 +1,2 @@
+This GIT gives us the code to apply simple authentication on MVC4 application with MySql database and Entity framework. [MySqlSimpleMembershipProvider](https://github.com/xyz37/MySqlSimpleMembershipProvider)
+Can someone please check it and implement in our portal ?
